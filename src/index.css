@@ -1,0 +1,45 @@
+/* ============================================================================
+   GLOBAL STYLES - TAILWIND CSS
+   ============================================================================
+   
+   Tailwind CSS is a utility-first CSS framework
+   Instead of writing custom CSS classes, we use pre-built utility classes
+   directly in our JSX (like "flex", "bg-blue-500", "text-center", etc.)
+   
+   Learn more: https://tailwindcss.com/docs
+   ============================================================================ */
+
+/* Import Tailwind CSS - this loads all utility classes */
+@import "tailwindcss";
+
+/* ============================================================================
+   CUSTOM GLOBAL STYLES (Optional)
+   ============================================================================
+   You can add custom global styles below if needed
+   ============================================================================ */
+
+/* Smooth scrolling for the entire page */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Custom scrollbar styling (optional enhancement) */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.1);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(168, 85, 247, 0.5);
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(168, 85, 247, 0.8);
+}
+
